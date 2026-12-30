@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How we made the toy film · Genga</title>
+<meta name="description" content="Every picture, block clip and prompt behind Forgotten Stories, made on Genga.">
+<meta property="og:title" content="How we made the toy film">
+<meta property="og:description" content="Every picture, block clip and prompt behind Forgotten Stories, made on Genga.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://gengalabs.github.io/learn/toy-film/m/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#16151a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%235555ff'/><rect x='9' y='9' width='14' height='14' fill='%23fbf8ee'/></svg>">
+<link rel="preload" href="m/Inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<header id="bar">
+  <a class="mark" href="https://genga.io" aria-label="Genga"><img src="m/wordmark.svg" alt="Genga" width="86" height="24"></a>
+  <nav aria-label="Steps"></nav>
+  <b id="now" aria-hidden="true"></b>
+  <i id="prog"></i>
+</header>
+
+<main>
+<section id="top">
+  <div class="wipe hero" data-shot="12" data-hero></div>
+  <div class="intro">
+    <h1>How we made the toy film</h1>
+    <div>
+      <p class="lead">Drag across the picture. The grey blocks are our plan. The toys are the film.</p>
+      <p class="lead">Everything behind it is on this page: 23 pictures, one room, 17 shots and every prompt.</p>
+    </div>
+  </div>
+</section>
+
+<section id="film" data-step="Watch">
+  <h2>Watch it first</h2>
+  <p class="lead">Forgotten Stories. An attic full of toys, left in the middle of their stories. Then they get up.</p>
+  <video class="player" controls playsinline preload="none" poster="m/film.webp" src="m/film.mp4"></video>
+</section>
+
+<section id="toys" data-step="Toys">
+  <h2>1. Make the toys</h2>
+  <p class="lead">One picture for each main toy, seen from every side. One picture for each group. Plain grey background, so nothing leaks into the film.</p>
+  <p class="tip"><b>What made them feel real:</b> we wrote what each toy is made of, and how it got worn. Bite marks, dust in the seams, a wheel missing.</p>
+  <div id="sheets"></div>
+  <p class="small">Tap one to see its prompt. Made with Seedream 5.0 Pro, 5 credits each.</p>
+</section>
+
+<section id="room" data-step="Room">
+  <h2>2. Build the room</h2>
+  <p class="lead">We built the attic in 3D, in Blender. It took three goes. Each time, look at it, write a note, change it.</p>
+  <ol class="tries">
+    <li>
+      <h3>First try</h3>
+      <img src="m/room/1.webp" width="1600" height="900" loading="lazy" alt="A tidy, symmetrical 3D attic with a desk in the middle and small coloured blocks for toys on the floor">
+      <blockquote><b>Joseph's note</b>Too uniform. We're in the center of it, and so is everything else. I want to move things around. New desk, boxes. Bring it to life.</blockquote>
+    </li>
+    <li>
+      <h3>Second try</h3>
+      <div class="pins"><img src="m/room/2.webp" width="1600" height="900" loading="lazy" alt="A messy attic with a closet standing in the middle of the room, furniture under a sheet and toys on a rug">
+        <i style="left:77%;top:40%">1</i><i style="left:87%;top:64%">2</i><i style="left:59%;top:53%">3</i><i style="left:55%;top:73%" class="ok">4</i></div>
+      <blockquote><b>Joseph's note</b>The toys are great, it's close. But the junk is all over the place, like the closet. Look up a real messy room. Make it more normal, more believable.</blockquote>
+      <ol class="fix"><li>Closet: back against the wall</li><li>Furniture under a sheet: out</li><li>Toy chest: out of the way</li><li class="ok">Toys: leave them</li></ol>
+    </li>
+    <li>
+      <h3>Third try</h3>
+      <div class="wipe" data-a="m/room/2.webp" data-b="m/room/3.webp" data-la="Before" data-lb="After" data-alt="The same attic before and after the notes: the closet moves to the back wall, a real bed goes along the side and a big rug holds the toys"></div>
+      <blockquote><b>Joseph's note</b>Yeah. Plan the camera.</blockquote>
+      <p class="tip"><b>What we learned:</b> we looked at photos of real messy rooms. The furniture stands straight against the walls. The mess is only the small things: toys, clothes, books.</p>
+    </li>
+  </ol>
+</section>
+
+<section id="blocks" data-step="Blocks">
+  <h2>3. Block the story</h2>
+  <p class="lead">Now play the whole film in that room, with a moving camera, before you spend a credit on video.</p>
+  <div class="two">
+    <figure><img src="m/room/plan1.webp" width="1280" height="720" loading="lazy" alt="First plan: flat cut-out pictures of toys standing in the 3D room"><figcaption><b>First plan.</b> Flat pictures of the toys. The pace was right, but pictures can't walk or fall over.</figcaption></figure>
+    <figure><img src="m/room/plan2.webp" width="1280" height="720" loading="lazy" alt="Second plan: the same shot with the toys as plain coloured blocks in a grey room"><figcaption><b>Second plan.</b> Every toy is a plain block, every surface is grey. Same shots, and now we can move everything.</figcaption></figure>
+  </div>
+  <blockquote><b>Joseph's note</b>Make them all little boxes, and then we can control them.</blockquote>
+  <h3>One colour, one toy</h3>
+  <ul id="who"></ul>
+  <p class="tip"><b>The rule for movement:</b> a toy only moves the way it's built. Legs walk, bases hop, wheels roll, wings fly. A tin of coins stays where it is.</p>
+</section>
+
+<section id="prompt" data-step="Prompt">
+  <h2>4. Write the prompt</h2>
+  <p class="lead">The clip says where things are and how they move. The pictures say what they look like. The prompt tells the model which is which.</p>
+  <p class="small">This is the real prompt for the robot shot. Tap a part.</p>
+  <div id="parts"><div id="tabs" role="tablist" aria-label="Parts of the prompt"></div><div id="part" role="tabpanel" tabindex="0"></div></div>
+</section>
+
+<section id="shots" data-step="Shots">
+  <h2>5. Film it, shot by shot</h2>
+  <p class="lead">All 17 shots, each one a first take. Drag to compare, then copy the prompt.</p>
+  <div id="strip"></div>
+  <div id="view">
+    <div id="stage"></div>
+    <div id="info"></div>
+  </div>
+</section>
+
+<section id="sound" data-step="Sound">
+  <h2>6. Add the sound</h2>
+  <p class="lead">Same picture, two sounds. Press play and switch between them.</p>
+  <div id="ab">
+    <video class="player" playsinline controls preload="none" poster="m/shots/09-film.webp" src="m/sound-before.mp4"></video>
+    <div class="seg" role="group" aria-label="Which sound"><button aria-pressed="true" data-s="before">Straight from the shots</button><button aria-pressed="false" data-s="after">Finished</button></div>
+  </div>
+  <ul class="plain">
+    <li><b>Clock.</b> Ticking means the real world. Silence means we're inside the stories.</li>
+    <li><b>Toys.</b> Real recordings for the steps, the string and the plane, laid under what the shots already had.</li>
+    <li><b>Music.</b> Written for the film. The tune is missing its last note until the logo.</li>
+    <li><b>Narrator.</b> A voice from ElevenLabs, read in one go and cut into 18 lines.</li>
+  </ul>
+</section>
+
+<section id="yours" data-step="Your turn">
+  <h2>7. Your turn</h2>
+  <p class="lead">Start with one shot. Remake the robot with our files, then swap in a toy of your own.</p>
+  <ol class="do">
+    <li><b>Get the kit.</b> The block clip, nine pictures and the prompt. <a class="cta" href="m/robot-shot-kit.zip" download>Download the robot kit</a></li>
+    <li><b>Open a canvas on Genga.</b> Add a video shot and pick Muse Video 2 Reference. <a class="quiet" href="https://genga.io" target="_blank" rel="noopener">Open Genga</a></li>
+    <li><b>Wire it up.</b> The clip first, then the pictures in order, 1 to 9. The prompt calls them by number.</li>
+    <li><b>Paste the prompt and run it.</b> 16:9, 5 seconds. Ours cost 48 credits.</li>
+    <li><b>Make it yours.</b> Swap the robot picture for your own toy, and change its line in the prompt.</li>
+  </ol>
+  <p class="tip"><b>No Blender?</b> We described our room to Claude and it built it in Blender for us. You can also block a scene with our free <a href="https://github.com/gengalabs/genga-previs" target="_blank" rel="noopener">Genga Previs skill</a>.</p>
+  <p class="small">What the film cost on Genga: 115 credits for the pictures and 1,026 for the video.</p>
+</section>
+</main>
+
+<dialog id="box" aria-label="Toy picture and prompt"><button class="x" aria-label="Close">Close</button><img alt=""><div><h3></h3><button class="copy cta">Copy prompt</button><pre></pre></div></dialog>
+<div id="toast" role="status"></div>
+<script src="data.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
