@@ -60,9 +60,9 @@ function show(n,user){const s=shots.find(q=>q.n===n);if(!s)return;
   const refs=el('div',{className:'refs'});s.r.forEach(([f,t],i)=>refs.append(el('div',{},el('img',{src:f.includes('/toys/')?f+'-t.webp':f+'.webp',alt:'',loading:'lazy'}),`${i+1}. ${t}`)));
   const side=el('div',{className:'side'},el('h3',{textContent:`${+n}. ${s.t}`}),el('p',{className:'small',textContent:`Muse Video 2 Reference · ${s.s} seconds · ${s.c} credits`}));
   if(s.w){const p=el('p',{className:'tip'});p.append(el('b',{textContent:'What we fixed: '}),s.w);side.append(p)}
-  side.append(el('div',{className:'btns'},cp,el('a',{className:'quiet',href:`m/shots/${n}-blocks.mp4`,download:`${n} blocks.mp4`,textContent:'Block clip'})),el('p',{className:'small',textContent:'Pictures wired in, in this order:'}),refs);
+  side.append(el('div',{className:'btns'},cp,el('a',{className:'quiet',href:`https://github.com/gengalabs/learn/raw/main/toy-film/m/shots/${n}-blocks.mp4`,target:'_blank',rel:'noopener',textContent:'Block clip'})),el('p',{className:'small',textContent:'Pictures wired in, in this order:'}),refs);
   const pr=el('pre');split(s.p).forEach(([h,t],i)=>{if(i)pr.append(el('b',{textContent:nice(h)}));mark(pr,t)});
-  $('#info').replaceChildren(side,el('div',{className:'pbox'},pr));if(user)history.replaceState(0,'','#shot-'+(+n))}
+  $('#info').replaceChildren(side,el('div',{className:'pbox'},pr));if(user)try{history.replaceState(null,'','#shot-'+(+n))}catch{}}
 shots.forEach(s=>{const b=el('button',{},el('img',{src:`m/shots/${s.n}-t.webp`,alt:'',width:320,height:180,loading:'lazy'}),`${+s.n}. ${s.t}`);b.dataset.n=s.n;b.onclick=()=>show(s.n,1);strip.append(b)});
 const at=()=>{const m=/^#shot-(\d+)$/.exec(location.hash);if(m){show(m[1].padStart(2,'0'),1);$('#shots').scrollIntoView();return 1}};at()||show('01');addEventListener('hashchange',at);
 
