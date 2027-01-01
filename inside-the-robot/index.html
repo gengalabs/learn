@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fly the camera anywhere</title>
+<meta name="claude:search" content="A step-by-step breakdown of how Genga flew a camera through an old wind-up robot: plain 3D in Blender, five pictures, three video prompts, one film that looks like a single shot. Drag to compare the 3D with the film, scrub the camera path, copy every prompt and a camera script, and download the robot. Dark page with large video. Also a making-of, tutorial or behind the scenes for impossible camera moves in AI film.">
+<meta name="description" content="The 3D file, the camera path and every prompt behind one impossible shot, made on Genga.">
+<meta property="og:title" content="Fly the camera anywhere">
+<meta property="og:description" content="The 3D file, the camera path and every prompt behind one impossible shot, made on Genga.">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#16151a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%235555ff'/><rect x='9' y='9' width='14' height='14' fill='%23fbf8ee'/></svg>">
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<header id="bar">
+  <a class="mark" href="https://genga.io" aria-label="Genga"><img src="m/wordmark.svg" alt="Genga" width="86" height="24"></a>
+  <nav aria-label="Steps"></nav>
+  <b id="now" aria-hidden="true"></b>
+  <i id="prog"></i>
+</header>
+
+<main>
+<section id="top">
+  <div class="wipe" data-v="m/hero" data-hero data-alt="The plain 3D robot next to the finished film"></div>
+  <div>
+    <h1>Fly the camera anywhere</h1>
+    <p class="lead">Drag across the picture. The plain robot is our 3D. The real one is the film.</p>
+    <p class="lead">It looks like one shot. It's three, and both joins are hidden. Everything we used is on this page, and you can take it.</p>
+    <ul class="facts"><li><b>27 seconds</b>of film</li><li><b>8 prompts</b>to copy</li><li><b>341 credits</b>on Genga</li></ul>
+  </div>
+</section>
+
+<section id="build" data-step="Build">
+  <h2>1. Build it rough</h2>
+  <p class="lead">We asked Claude to build a robot in Blender, which is free. Outside and inside. Plain colours, no textures, no lighting.</p>
+  <div class="two">
+    <figure><img src="m/pics/portrait-3d.webp" width="960" height="720" loading="lazy" alt="The plain green 3D robot from the front, in a simple workshop"><figcaption><b>Outside.</b> He is 24 cm tall. Real sizes make the camera easier to plan.</figcaption></figure>
+    <figure><img src="m/pics/gears-3d.webp" width="960" height="720" loading="lazy" alt="Plain brass gears, rods and wires inside the 3D robot"><figcaption><b>Inside.</b> Gears, a spring, wires, and a light bulb for a heart. He's hollow, so the camera fits.</figcaption></figure>
+  </div>
+  <div class="code" id="ask"><header><p>Ask Claude for yours<span>A starting point we wrote for you. We went back and forth on ours.</span></p><button class="cta">Copy</button></header><pre tabindex="0"></pre></div>
+</section>
+
+<section id="camera" data-step="Camera">
+  <h2>2. Fly the camera</h2>
+  <p class="lead">Say where the camera is, second by second. The computer glides between the points. Press play and watch it go through him.</p>
+  <div id="fly">
+    <figure><canvas id="side" width="960" height="720" role="img" aria-label="The robot from the side, see-through, with the camera's path drawn through him"></canvas><figcaption><b>The path.</b> In through his back, out through his eye.</figcaption></figure>
+    <figure><canvas id="eye" width="960" height="720" role="img" aria-label="What the camera sees at the same moment"></canvas><figcaption><b>What the camera sees.</b> If it's exciting in plain 3D, the film will be too.</figcaption></figure>
+  </div>
+  <div id="flybar"><button id="flyplay" aria-label="Play"></button><input id="flyat" type="range" min="0" max="647" value="0" step="1" aria-label="Move along the flight"><output id="flyout"></output></div>
+  <p class="tip"><b>Get closer than feels safe.</b> Small things feel huge when the lens nearly touches them.</p>
+  <p class="tip"><b>Hide the joins.</b> Make each flight its own clip. End it somewhere black, like a keyhole, and start the next one in black. Ours are 4:3, 24 frames a second, 8 to 10 seconds each.</p>
+  <div class="code" id="code"><header><p>The camera script<span>Paste it into Blender's Scripting tab, change the points, press Run.</span></p><button class="cta">Copy</button></header><pre tabindex="0"></pre></div>
+</section>
+
+<section id="pictures" data-step="Pictures">
+  <h2>3. Turn five frames into photos</h2>
+  <p class="lead">Take a still from the 3D for each place the camera visits. Each one becomes a real photo, with everything in the same spot.</p>
+  <div class="picks" style="--n:5"></div>
+  <div class="show"></div>
+</section>
+
+<section id="flights" data-step="Flights">
+  <h2>4. Make the flights</h2>
+  <p class="lead">The 3D clip says where the camera goes. The photos say how it looks. Tell the model that, or it copies the plain 3D too.</p>
+  <div class="picks" style="--n:3"></div>
+  <div class="show"></div>
+</section>
+
+<section id="join" data-step="Join">
+  <h2>5. Join them in the dark</h2>
+  <p class="lead">Put the three clips in a row. The joins are already black, so there's nothing to hide. The last frame matches the first, so it loops.</p>
+  <ul id="joins">
+    <li style="--i:url(m/shots/A-t.webp);--r:#000"><b>Flight A</b></li><li style="--i:url(m/shots/B-t.webp);--l:#000;--r:#000"><b>Flight B</b></li><li style="--i:url(m/shots/C-t.webp);--l:#000"><b>Flight C</b></li>
+  </ul>
+  <div id="marks"><p><b>0:09</b>in the keyhole</p><p><b>0:19</b>in his neck</p></div>
+  <ul class="plain">
+    <li><b>Ticking.</b> The clips came with their own sound, and the clockwork was good. We kept it.</li>
+    <li><b>Air and music.</b> We added both after. A rush of air sells the speed.</li>
+  </ul>
+</section>
+
+<section id="wrong" data-step="Mistakes">
+  <h2>What went wrong</h2>
+  <ul class="oops">
+    <li><h3>A picture went missing</h3><p>Our first go at flight A failed. The second picture had replaced the first one.</p><p><b>Fix:</b> check both pictures are wired in before you run it.</p></li>
+    <li><h3>He came out of the eye too fast</h3><p>The film jumped from dark to bright in one frame.</p><p><b>Fix:</b> a warm glow for under a second as we pass through the glass. We added it in the edit.</p></li>
+    <li><h3>The film ran late</h3><p>Around his heart, the film is up to half a second behind our 3D clip.</p><p><b>Fix:</b> nothing in the film. We only re-timed the 3D you see here, so they match side by side.</p></li>
+  </ul>
+</section>
+
+<section id="yours" data-step="Your turn">
+  <h2>6. Your turn</h2>
+  <p class="lead">Start with our robot. Then fly through something of your own: a watch, a camera, a music box.</p>
+  <ol class="do">
+    <li><b>Get the kit.</b> The robot with all three flights in it, the clips, the pictures and the prompts. <a class="cta" href="https://github.com/gengalabs/learn/raw/main/inside-the-robot/m/robot-flight-kit.zip" target="_blank" rel="noopener">Download the kit</a></li>
+    <li><b>Look around.</b> Open robot.blend in Blender 5.3 or newer and press Space. You fly through him.</li>
+    <li><b>Open a canvas on Genga.</b> Add a video shot and pick Muse Video 2 Reference. <a class="quiet" href="https://genga.io" target="_blank" rel="noopener">Open Genga</a></li>
+    <li><b>Wire it up.</b> The 3D clip, then the two pictures in order. Paste the prompt and run it.</li>
+    <li><b>Make it yours.</b> Build your own thing, move the camera points, and show us in #showcase.</li>
+  </ol>
+  <p class="small">What ours cost on Genga: 85 credits for the five pictures and 256 for the three flights.</p>
+</section>
+</main>
+
+<div id="toast" role="status"></div>
+<script src="data.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
